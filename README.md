@@ -21,7 +21,7 @@
   <br><br>
   <img src="https://raw.githubusercontent.com/mallu-musa/mallu-musa/refs/heads/main/github-metrics-languages.svg?v=3" alt="Most used languages"/>
   <br><br>
-  <img src="https://streak-stats.demolab.com/?user=mntgxo&hide_border=true&theme=dark" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=mallu-musa&hide_border=true&theme=dark" alt="GitHub streak"/>
 </p>
 
 ---
