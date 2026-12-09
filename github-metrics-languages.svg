@@ -3,10 +3,10 @@
 <text x="20" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#58a6ff">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="440" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><rect x="20" y="46" width="440" height="8" fill="#30363d"/>
-<rect x="20.00" y="46" width="165.16" height="8" fill="#e34c26"/>
-<rect x="185.16" y="46" width="130.25" height="8" fill="#563d7c"/>
-<rect x="315.41" y="46" width="91.43" height="8" fill="#f1e05a"/>
-<rect x="406.84" y="46" width="53.16" height="8" fill="#3572A5"/>
+<rect x="20.00" y="46" width="165.15" height="8" fill="#e34c26"/>
+<rect x="185.15" y="46" width="130.24" height="8" fill="#563d7c"/>
+<rect x="315.39" y="46" width="91.42" height="8" fill="#f1e05a"/>
+<rect x="406.81" y="46" width="53.19" height="8" fill="#3572A5"/>
 </g>
 <circle cx="25" cy="86" r="5" fill="#e34c26"/>
 <text x="38" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">37.5%</tspan></text>
