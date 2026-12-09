@@ -23,7 +23,7 @@ API = "https://api.github.com"
 USER = os.environ.get("GH_USER", "mallu-musa")
 TOKEN = os.environ.get("GH_TOKEN", "")
 OUT = os.environ.get("OUT_FILE", "github-metrics-languages.svg")
-TOP_N = int(os.environ.get("TOP_N", "4"))
+TOP_N = int(os.environ.get("TOP_N", "8"))
 MAX_REPOS = int(os.environ.get("MAX_REPOS", "0"))
 
 COLORS = {
