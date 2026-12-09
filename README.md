@@ -26,14 +26,6 @@
 
 ---
 
-# 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mallu-musa&theme=github-dark" alt="Activity graph"/>
-</p>
-
----
-
 # 🛠 Tech & Live Metrics
 
 <p align="center">
