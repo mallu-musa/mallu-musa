@@ -3,17 +3,17 @@
 <text x="20" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#58a6ff">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="440" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><rect x="20" y="46" width="440" height="8" fill="#30363d"/>
-<rect x="20.00" y="46" width="221.28" height="8" fill="#e34c26"/>
-<rect x="241.28" y="46" width="102.47" height="8" fill="#563d7c"/>
-<rect x="343.75" y="46" width="74.67" height="8" fill="#f1e05a"/>
-<rect x="418.42" y="46" width="41.58" height="8" fill="#3572A5"/>
+<rect x="20.00" y="46" width="221.09" height="8" fill="#e34c26"/>
+<rect x="241.09" y="46" width="99.82" height="8" fill="#563d7c"/>
+<rect x="340.91" y="46" width="80.21" height="8" fill="#f1e05a"/>
+<rect x="421.12" y="46" width="38.88" height="8" fill="#3572A5"/>
 </g>
 <circle cx="25" cy="86" r="5" fill="#e34c26"/>
-<text x="38" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">50.3%</tspan></text>
+<text x="38" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">50.2%</tspan></text>
 <circle cx="245" cy="86" r="5" fill="#563d7c"/>
-<text x="258" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">23.3%</tspan></text>
+<text x="258" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">22.7%</tspan></text>
 <circle cx="25" cy="110" r="5" fill="#f1e05a"/>
-<text x="38" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">17.0%</tspan></text>
+<text x="38" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">18.2%</tspan></text>
 <circle cx="245" cy="110" r="5" fill="#3572A5"/>
-<text x="258" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">9.4%</tspan></text>
+<text x="258" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">8.8%</tspan></text>
 </svg>
